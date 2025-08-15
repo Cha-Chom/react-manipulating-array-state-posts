@@ -1,3 +1,5 @@
+import { postData } from "../raw-data/post-data";
+
 function Posts() {
   return (
     <div class="app-wrapper">
